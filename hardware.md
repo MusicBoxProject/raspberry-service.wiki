@@ -7,8 +7,15 @@ The Music Box is composed of:
  * one RFID reader with the microchip RS522 (the [Velleman VMA405 module](https://www.velleman.eu/products/view/?id=435568) for instance);
  * some RFID tags to play with;
  * eight [Female/Female Jumper Wires](https://www.adafruit.com/product/1950) to connect RFID reader to the Raspberry Pi GPIOs;
- * a pair of usb speakers;
+ * a pair of USB speakers;
  * a micro USB power supply (5V, 2A min).
+
+For instance, you can buy all the electronic stuff you need to [Atlantique Composants](http://www.atlantique-composants.fr/):
+ * [ODDRASPBERRYPI3](http://www.atlantique-composants.fr/ProductCard/ODDRASPBERRYPI3/raspberry-pi-3-b-ordinateur)
+ * [VDMSD32G](http://www.atlantique-composants.fr/ProductCard/VDMSD32G/carte-memoire-micro-sd-32go)
+ * [ODDAVMA405](http://www.atlantique-composants.fr/ProductCard/ODDAVMA405/module-de-lecture-d-ecriture)
+ * [ODPESNFF](http://www.atlantique-composants.fr/ProductCard/ODPESNFF/nappe-dupont-f-f-22cm-40-cts)
+ * [ODDRASPALIM](http://www.atlantique-composants.fr/ProductCard/ODDRASPALIM/alimentation-5vdc-2-5a-micro)
 
 ## optional hardware
 For the development process, you need extra hardware:
